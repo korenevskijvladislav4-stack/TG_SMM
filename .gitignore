@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+backend/.env
+*.db
+*.db-shm
+*.db-wal
+secret.key
+INITIAL_ADMIN_PASSWORD.txt
+backend/.venv/
+backend/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.claude/settings.local.json
